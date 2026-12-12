@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>大周帝國</title>
+<meta name="claude:search" content="A playful fan-made website for a fictional K-pop themed empire called 大周帝國 (The Great Chou Empire), in imperial gold and navy with apricot and neon magenta accents. It has a crest, a supreme emperor-emeritus honour, the president, a nine-member cabinet, a list of national anthems by year, a history timeline, a mock constitution, and a citizen ID card maker where you upload a photo and download the card as an image. Resembles a parody national government portal.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600;900&family=Noto+Sans+TC:wght@400;500;700&family=Cinzel:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--navy:#141b3a;--deep:#0b1026;--gold:#d8ac43;--gold2:#f3d27a;--red:#a3182c;--apr:#fcc89b;--mag:#ff5fa2;--paper:light-dark(#fbf7ee,#0f1430);--ink:light-dark(#1b1a22,#f2ecdc);--mute:light-dark(#5b5867,#b8b2a2);--card:light-dark(#fff,#18204a);--hot:light-dark(#c2185b,#ff7fb5)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 "Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Noto Serif TC",serif;line-height:1.1;margin:0}
+h2{font-size:clamp(30px,5vw,46px);font-weight:900}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+section{padding:80px 0}
+.lat{font-family:Cinzel,serif;letter-spacing:.04em;color:var(--gold)}
+.sub{color:var(--mute);margin:10px 0 36px}
+.stripe{height:8px;background:linear-gradient(90deg,var(--apr),var(--mag),var(--apr))}
+.emb{position:relative;display:inline-block;aspect-ratio:1}
+.emb svg{display:block;width:100%;height:100%}
+.emb i{position:absolute;left:0;right:0;top:55%;transform:translateY(-50%);text-align:center;font:900 normal 1em "Noto Serif TC",serif;color:#fff;text-shadow:0 2px 6px #7a0f3a99}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:9;background:var(--deep);color:#f2ecdc;border-bottom:2px solid var(--gold)}
+nav .wrap{display:flex;align-items:center;gap:16px;height:60px}
+nav .brand{display:flex;align-items:center;gap:8px;font-family:"Noto Serif TC",serif;font-weight:900;font-size:21px;color:var(--gold2);text-decoration:none;flex:none}
+nav .brand .emb{width:40px;font-size:15px}
+nav .links{display:flex;gap:2px;overflow-x:auto;margin-left:auto;scrollbar-width:none}
+nav .links a{flex:none;text-decoration:none;color:inherit;padding:8px 11px;border-radius:6px;font-size:15px}
+nav .links a:hover,nav .links a:focus-visible{background:#ffffff1a;outline:none}
+</style>
+<nav><div class="wrap">
+<a class="brand" href="#top"><span class="emb" data-emb><i>周</i></span>大周帝國</a>
+<div class="links"><a href="#emperor">太上皇</a><a href="#president">總統府</a><a href="#cabinet">內閣</a><a href="#crest">國徽</a><a href="#anthems">國歌</a><a href="#history">國史</a><a href="#law">憲法</a><a href="#join">入籍</a></div>
+</div></nav>
+
+<style>
+#top{background:radial-gradient(120% 90% at 70% 30%,#2a2f6e 0%,var(--navy) 45%,var(--deep) 100%);color:#f2ecdc;padding:48px 0 0;position:relative;overflow:hidden}
+#top::before{content:"";position:absolute;inset:auto -10% -30% 40%;height:70%;background:radial-gradient(closest-side,#ff5fa233,transparent);pointer-events:none}
+#top .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;align-items:end;position:relative}
+#top .copy{padding-bottom:64px}
+#top .copy>.emb{width:110px;font-size:40px;margin-bottom:10px}
+#top h1{font-size:clamp(56px,10vw,120px);font-weight:900;color:var(--gold2);text-shadow:0 4px 30px #d8ac4355;letter-spacing:.04em}
+#top .en{font-size:clamp(18px,2.6vw,28px);margin:10px 0 20px}
+#top p{max-width:34em;color:#d9d3c2;font-size:17px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid var(--gold);cursor:pointer;font-size:16px;font-family:inherit}
+.btn.g{background:linear-gradient(180deg,var(--gold2),var(--gold));color:#1b1405}
+.btn.m{background:linear-gradient(90deg,var(--apr),var(--mag));color:#3a0820;border-color:var(--mag)}
+.btn.o{color:var(--gold2);background:transparent}
+.btn:focus-visible{outline:3px solid var(--mag);outline-offset:3px}
+.btn:disabled{opacity:.5;cursor:default}
+#top figure{margin:0;align-self:stretch;display:flex;align-items:flex-end}
+#top figure img{width:100%;max-height:640px;object-fit:cover;object-position:top;border-radius:220px 220px 0 0;border:3px solid var(--gold);border-bottom:0;box-shadow:0 0 80px #ff5fa240}
+.ribbon{background:linear-gradient(90deg,var(--red),#7a0f20);color:#fff;border-top:2px solid var(--gold)}
+.ribbon .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;padding-block:22px;text-align:center}
+.ribbon b{display:block;font-family:"Noto Serif TC",serif;font-size:clamp(22px,3.4vw,34px);color:var(--gold2)}
+.ribbon span{font-size:14px;opacity:.9}
+@media(max-width:780px){#top .wrap{grid-template-columns:1fr}#top .copy{padding-bottom:0}#top figure{max-width:420px;margin:0 auto}.ribbon .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<header id="top">
+<div class="wrap">
+<div class="copy">
+<span class="emb" data-emb><i>周</i></span>
+<div class="lat">IMPERIUM MAGNUM CHOU</div>
+<h1>大周帝國</h1>
+<div class="en lat">THE GREAT CHOU EMPIRE</div>
+<p>以美貌立國、以實力治國、以九人同心定天下。這裡是 ONCE 子民的永恆故鄉——由總統周孑瑜領導，以杏桃色與霓虹洋紅為國色，以 Cheer Up 為國民精神。</p>
+<div class="btns"><a class="btn m" href="#join">申請入籍・製作身分證</a><a class="btn o" href="#emperor">晉見太上皇</a></div>
+</div>
+<figure><img src="president.jpg" alt="身著金色軍禮服、頭戴羽飾軍帽的總統肖像"></figure>
+</div>
+<div class="ribbon"><div class="wrap">
+<div><b>9</b><span>內閣成員</span></div>
+<div><b>10.20</b><span>建國紀念日</span></div>
+<div><b>ONCE</b><span>國民名稱</span></div>
+<div><b>∞</b><span>國力指數</span></div>
+</div></div>
+<div class="stripe"></div>
+</header>
+
+<style>
+#emperor{background:radial-gradient(90% 120% at 50% 0%,#3a0d1c,#170812 70%);color:#f8eedb;text-align:center;position:relative;overflow:hidden}
+#emperor::before{content:"";position:absolute;inset:0;background:repeating-conic-gradient(from 0deg at 50% 0%,#d8ac4312 0 6deg,transparent 6deg 12deg);pointer-events:none}
+#emperor .wrap{position:relative}
+.crown{width:120px;margin:0 auto 14px}
+#emperor .rank{display:inline-block;border:1.5px solid var(--gold);color:var(--gold2);border-radius:999px;padding:4px 16px;font-weight:700;font-size:15px}
+#emperor h2{font-size:clamp(48px,9vw,104px);color:var(--gold2);margin:18px 0 4px;text-shadow:0 0 40px #d8ac4388}
+#emperor .cn{font-family:"Noto Serif TC",serif;font-size:clamp(24px,4vw,40px);font-weight:900;color:var(--apr)}
+#emperor .lead{max-width:40em;margin:18px auto 34px;color:#e4d6bd;font-size:17px}
+.titles{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;max-width:980px;margin:0 auto}
+.titles span{background:#ffffff10;border:1px solid #d8ac4388;border-radius:10px;padding:10px 16px;font-weight:700}
+.titles span:first-child{background:linear-gradient(180deg,var(--gold2),var(--gold));color:#2a1a02;border-color:var(--gold2)}
+.order{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;max-width:760px;margin:40px auto 0;background:var(--gold);border:2px solid var(--gold);border-radius:12px;overflow:hidden}
+.order div{background:#1e0b14;padding:14px 10px}
+.order b{display:block;font-family:"Noto Serif TC",serif;font-size:22px;color:var(--gold2)}
+.order small{color:#d8c7a8}
+@media(max-width:520px){.order{grid-template-columns:1fr}}
+</style>
+<section id="emperor"><div class="wrap">
+<svg class="crown" viewBox="0 0 120 80" aria-hidden="true"><defs><linearGradient id="cg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7dc8c"/><stop offset="1" stop-color="#b8862a"/></linearGradient></defs><path d="M10 70 L4 18 L34 42 L60 6 L86 42 L116 18 L110 70 Z" fill="url(#cg)" stroke="#fff3c4" stroke-width="2"/><rect x="10" y="64" width="100" height="12" rx="3" fill="url(#cg)"/><circle cx="60" cy="44" r="7" fill="#ff5fa2"/><circle cx="32" cy="54" r="5" fill="#fcc89b"/><circle cx="88" cy="54" r="5" fill="#fcc89b"/><circle cx="4" cy="16" r="4" fill="#f7dc8c"/><circle cx="60" cy="5" r="5" fill="#f7dc8c"/><circle cx="116" cy="16" r="4" fill="#f7dc8c"/></svg>
+<span class="rank">帝國最高位階・位在總統之上</span>
+<h2 class="lat" style="font-family:Cinzel,serif">Angus Cheng</h2>
+<div class="cn">大周帝國 太上皇</div>
+<p class="lead">帝國的開國元勳與精神支柱。總統周孑瑜登基當日，由太上皇親手奉上黃金寶座；自此帝國一切國策，皆須太上皇微笑點頭方得施行。</p>
+<div class="titles" id="titles"></div>
+<div class="order">
+<div><b>第 0 號</b><small>國民身分證編號</small></div>
+<div><b>永久</b><small>任期</small></div>
+<div><b>全境</b><small>應援棒調度權</small></div>
+</div>
+</div></section>
+
+<style>
+#president .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}
+.seal{width:84px;height:84px;border-radius:50%;border:3px double var(--gold);display:grid;place-items:center;font-family:"Noto Serif TC",serif;font-weight:900;font-size:30px;color:var(--hot);margin-bottom:18px}
+.tag{color:var(--hot);font-weight:700;margin-bottom:8px}
+#president h2 small{display:block;font-size:18px;color:var(--mute);font-weight:600;margin-top:10px}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px;background:var(--gold);border:2px solid var(--gold);border-radius:12px;overflow:hidden;margin-top:28px}
+.facts div{background:var(--card);padding:14px 16px}
+.facts dt{font-size:13px;color:var(--mute)}
+.facts dd{margin:2px 0 0;font-weight:700;font-size:17px}
+.decree{background:var(--navy);color:#f2ecdc;border-radius:16px;padding:32px;border:2px solid var(--gold);border-top:8px solid var(--mag)}
+.decree h3{color:var(--gold2);font-size:26px;margin-bottom:14px}
+.decree ol{margin:0;padding-left:1.4em}
+.decree li{margin:8px 0}
+@media(max-width:780px){#president .wrap{grid-template-columns:1fr}}
+</style>
+<section id="president"><div class="wrap">
+<div>
+<div class="seal">瑜</div>
+<div class="tag">大周帝國 第一任總統</div>
+<h2>周孑瑜 閣下<small>President of the Great Chou Empire</small></h2>
+<p style="margin-top:18px;color:var(--mute)">帝國開國元首，以一身金色禮服與沉靜目光聞名於世。總統府位於舞台正中央的黃金寶座，全年開放 ONCE 子民以應援棒朝聖。</p>
+<dl class="facts">
+<div><dt>職稱</dt><dd>總統兼三軍門面統帥</dd></div>
+<div><dt>誕辰</dt><dd>6 月 14 日（國定假日）</dd></div>
+<div><dt>就職地點</dt><dd>黃金寶座</dd></div>
+<div><dt>上級</dt><dd>太上皇 Angus Cheng</dd></div>
+</dl>
+</div>
+<div class="decree">
+<h3>總統府施政綱領</h3>
+<ol>
+<li>每日至少一次回眸，以穩定國民心率。</li>
+<li>推動「門面外交」，所到之處自動成為熱搜。</li>
+<li>國庫以應援棒燈光儲存能量，永不斷電。</li>
+<li>保障全體 ONCE 的追星自由與休息權利。</li>
+<li>每逢回歸，全國放假一日（精神上）。</li>
+</ol>
+</div>
+</div></section>
+
+<style>
+#cabinet{background:var(--navy);color:#f2ecdc}
+#cabinet h2{color:var(--gold2)}
+#cabinet .sub{color:#c9c2ae}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:16px}
+.min{background:#ffffff0d;border:1px solid #d8ac4366;border-radius:14px;padding:20px;transition:transform .2s,border-color .2s}
+.min:hover{transform:translateY(-3px);border-color:var(--mag)}
+.min .ico{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;font-family:"Noto Serif TC",serif;font-weight:900;font-size:20px;color:#3a0820;background:linear-gradient(135deg,var(--apr),var(--mag));margin-bottom:12px}
+.min.p{background:linear-gradient(160deg,#a3182c,#6d0d1c);border-color:var(--gold)}
+.min.p .ico{background:linear-gradient(180deg,var(--gold2),var(--gold))}
+.min h3{font-size:20px;color:var(--gold2)}
+.min .role{font-weight:700;margin:4px 0 6px}
+.min p{margin:0;font-size:14px;color:#d1cab6}
+.stagepic{margin:48px 0 0;border-radius:16px;overflow:hidden;border:2px solid var(--gold)}
+.stagepic img{display:block;width:100%;height:auto}
+.stagepic figcaption{background:var(--deep);padding:12px 16px;font-size:14px;color:#c9c2ae}
+</style>
+<section id="cabinet"><div class="wrap">
+<h2>帝國內閣</h2>
+<p class="sub">九位閣員，一個帝國。每位部長的施政口號都取自帝國國歌。職務純屬粉絲虛構。</p>
+<div class="grid" id="mins"></div>
+<figure class="stagepic"><img src="stage.jpg" alt="舞台上九人身穿軍禮服，中央者坐於黃金寶座，背景大螢幕寫著大周帝國"><figcaption>開國大典實況：總統登基，八部閣員列隊兩側，全場應援棒齊亮。</figcaption></figure>
+</div></section>
+
+<style>
+#crest .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:48px;align-items:center}
+#crest .big{width:min(100%,360px);font-size:clamp(70px,12vw,130px);margin:0 auto;display:block}
+.sym{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:24px}
+.sym>div{background:var(--card);border:1.5px solid #d8ac4388;border-radius:14px;padding:16px}
+.sym b{display:block;font-family:"Noto Serif TC",serif;font-size:19px}
+.sym small{color:var(--mute)}
+.sw{display:flex;gap:6px;margin-bottom:8px}
+.sw span{width:34px;height:34px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px #0002}
+@media(max-width:780px){#crest .wrap{grid-template-columns:1fr}}
+</style>
+<section id="crest"><div class="wrap">
+<span class="emb big" data-emb><i>周</i></span>
+<div>
+<h2>國徽與國家象徵</h2>
+<p class="sub" style="margin-bottom:0">國徽中央為杏桃與洋紅交融的圓盾，上書「周」字；環繞的九顆星代表九位閣員，兩側月桂象徵每一座一位獎盃，頂上皇冠獻給太上皇與全體 ONCE。</p>
+<div class="sym">
+<div><div class="sw"><span style="background:#fcc89b"></span><span style="background:#ff5fa2"></span></div><b>國色</b><small>杏桃色 Apricot・霓虹洋紅 Neon Magenta</small></div>
+<div><b>國民</b><small>ONCE——「只要愛我們一次，我們就會加倍回報」</small></div>
+<div><b>國家手勢</b><small>雙手比出哭臉的 TT 手勢</small></div>
+<div><b>國家口號</b><small>One in a million!</small></div>
+<div><b>國器</b><small>應援棒，全國統一亮燈</small></div>
+<div><b>國定紀念日</b><small>10 月 20 日 建國紀念日</small></div>
+</div>
+</div>
+</div></section>
+
+<style>
+#anthems{background:linear-gradient(135deg,#fcc89b,#ff8fbf 60%,#ff5fa2);color:#3a0820}
+#anthems .sub{color:#5a1636}
+.songs{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:12px}
+.song{background:#ffffffb3;border-radius:12px;padding:14px 16px;border:1.5px solid #ffffff}
+.song b{display:block;font-size:17px;line-height:1.3}
+.song small{color:#7a2348;font-variant-numeric:tabular-nums}
+.song.k{background:#3a0820;color:#fff3e6;border-color:var(--gold)}
+.song.k small{color:var(--gold2)}
+</style>
+<section id="anthems"><div class="wrap">
+<h2>帝國國歌名錄</h2>
+<p class="sub">歷年頒布之國歌，任一首播放時全體國民應起立應援。深色者為開國國歌。</p>
+<div class="songs" id="songs"></div>
+</div></section>
+
+<style>
+#history h2{margin-bottom:36px}
+.tl{position:relative;padding-left:32px;border-left:3px solid var(--gold);max-width:820px}
+.ev{position:relative;padding:0 0 30px}
+.ev::before{content:"";position:absolute;left:-42px;top:4px;width:17px;height:17px;border-radius:50%;background:var(--mag);border:3px solid var(--gold)}
+.ev b{font-family:"Noto Serif TC",serif;font-size:24px;color:var(--hot)}
+.ev h3{font-size:20px;margin:4px 0}
+.ev p{margin:0;color:var(--mute)}
+</style>
+<section id="history"><div class="wrap">
+<h2>帝國國史</h2>
+<div class="tl" id="tl"></div>
+</div></section>
+
+<style>
+#law{background:linear-gradient(180deg,#f3e2b4,#e9cf86);color:#2a1d07}
+#law .doc{max-width:860px;margin:0 auto;text-align:center}
+#law .pre{opacity:.8;margin:8px 0 32px}
+.arts{display:grid;text-align:left}
+.art{display:grid;grid-template-columns:96px minmax(0,1fr);gap:16px;padding:16px 0;border-top:1px solid #8a6a2066}
+.art b{font-family:"Noto Serif TC",serif;font-size:18px;color:#a3182c}
+@media(max-width:520px){.art{grid-template-columns:1fr;gap:2px}}
+</style>
+<section id="law"><div class="wrap"><div class="doc">
+<h2>大周帝國憲法</h2>
+<div class="pre">建國元年 由太上皇御准・ONCE 全體子民共同制定</div>
+<div class="arts" id="arts"></div>
+</div></div></section>
+
+<style>
+#join .wrap{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:40px;align-items:start}
+form{background:var(--card);border:2px solid var(--gold);border-radius:16px;padding:24px;display:grid;gap:16px}
+label{font-weight:700;font-size:15px;display:grid;gap:6px}
+input,select{font:16px "Noto Sans TC",sans-serif;min-height:48px;padding:0 14px;border-radius:10px;border:1.5px solid #b9a368;background:var(--paper);color:var(--ink)}
+input[type=file]{padding:10px}
+input:focus-visible,select:focus-visible{outline:3px solid var(--mag);outline-offset:1px}
+#out{display:block;width:100%;height:auto;border-radius:18px;box-shadow:0 20px 50px #0b102655}
+.acts{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:16px}
+#msg{color:var(--mute);font-size:14px}
+@media(max-width:860px){#join .wrap{grid-template-columns:1fr}}
+</style>
+<section id="join"><div class="wrap">
+<div>
+<h2>申請入籍</h2>
+<p class="sub" style="margin-bottom:20px">上傳照片、填寫資料，右邊的身分證即時更新，完成後可下載成圖片。照片只在你的瀏覽器裡處理，不會上傳。</p>
+<form id="f">
+<label>大頭照<input type="file" id="ph" accept="image/*"></label>
+<label>姓名<input id="nm" maxlength="14" value="王小明"></label>
+<label>最愛的閣員<select id="bias"></select></label>
+<label>國民身分<select id="rank"><option>一般國民</option><option>應援棒守衛隊</option><option>總統府禮賓官</option><option>國歌合唱團團員</option><option>帝國首席粉絲</option></select></label>
+</form>
+</div>
+<div>
+<img id="out" alt="大周帝國國民身分證預覽">
+<div class="acts"><button class="btn m" id="dl" type="button">下載身分證</button><span id="msg">手機上也可以長按圖片儲存。</span></div>
+</div>
+</div></section>
+
+<style>
+footer{background:var(--deep);color:#a9a391;padding:36px 0;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px}
+footer b{color:var(--gold2);font-family:"Noto Serif TC",serif}
+</style>
+<div class="stripe"></div>
+<footer><div class="wrap">
+<div><b>♛ 大周帝國</b>　The Great Chou Empire・太上皇 Angus Cheng 御准</div>
+<div>本站為粉絲惡搞創作，與任何真實國家、經紀公司或官方單位無關。</div>
+</div></footer>
+
+<script>
+{
+/* ---------- 國徽 ---------- */
+let leaves='';
+for(let s of [-1,1])for(let i=0;i<9;i++){const f=(100+i*13)*Math.PI/180,x=100+s*(-Math.cos(f)*-1)*80*(-1),y=112+Math.sin(f)*80;const X=(100-s*Math.abs(Math.cos(f))*80*(i?1:1));leaves+=`<ellipse cx="${(100+s*-Math.cos(f)*80).toFixed(1)}" cy="${y.toFixed(1)}" rx="6" ry="13" transform="rotate(${(s*-(100+i*13)).toFixed(1)} ${(100+s*-Math.cos(f)*80).toFixed(1)} ${y.toFixed(1)})" fill="url(#eg)"/>`}
+let stars='';
+for(let i=0;i<9;i++){const a=(-90+i*40)*Math.PI/180,x=100+Math.cos(a)*55,y=112+Math.sin(a)*55;stars+=`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="3.4" fill="#fff8e1"/>`}
+const EMB=`<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="ep" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fcc89b"/><stop offset="1" stop-color="#ff5fa2"/></linearGradient><linearGradient id="eg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7dc8c"/><stop offset="1" stop-color="#b8862a"/></linearGradient></defs>${leaves}<circle cx="100" cy="112" r="66" fill="url(#eg)"/><circle cx="100" cy="112" r="60" fill="url(#ep)"/><circle cx="100" cy="112" r="48" fill="none" stroke="#fff8e1" stroke-width="1.5" opacity=".7"/>${stars}<path d="M66 46 L60 14 L82 30 L100 4 L118 30 L140 14 L134 46 Z" fill="url(#eg)" stroke="#fff3c4" stroke-width="1.5"/><circle cx="100" cy="32" r="5" fill="#ff5fa2"/><circle cx="80" cy="38" r="3.5" fill="#fcc89b"/><circle cx="120" cy="38" r="3.5" fill="#fcc89b"/></svg>`;
+document.querySelectorAll('[data-emb]').forEach(e=>e.insertAdjacentHTML('afterbegin',EMB));
+
+/* ---------- 太上皇稱號 ---------- */
+const titles=["大周帝國太上皇","開國元勳","帝國最高國務顧問","黃金寶座監造官","應援棒全境大元帥","國歌最終審定官","ONCE 永久名譽總會長","憲法最終解釋者"];
+document.getElementById('titles').innerHTML=titles.map(t=>`<span>${t}</span>`).join('');
+
+/* ---------- 內閣 ---------- */
+const mins=[
+["瑜","周孑瑜","總統","帝國元首，坐鎮黃金寶座。施政口號：Feel Special。",1],
+["娜","林娜璉","國務總理","統籌內閣與兔兔外交。施政口號：POP!"],
+["延","俞定延","國防部長","帥氣守護疆土。施政口號：Signal。"],
+["桃","平井桃","文化部長（舞蹈司）","國家舞蹈標準制定者。施政口號：Dance The Night Away。"],
+["湊","湊崎紗夏","外交部長","以笑容締結邦交。施政口號：Cheer Up（Shy shy shy）。"],
+["效","朴志效","國會議長","主音兼隊長，一聲令下全場齊唱。施政口號：Killin' Me Good。"],
+["名","名井南","藝術部長","優雅芭蕾之魂。施政口號：What is Love?"],
+["賢","金多賢","新聞部長","國家綜藝台台長。施政口號：Knock Knock。"],
+["彩","孫彩瑛","創意部長","國家畫院院長兼作詞官。施政口號：Fancy。"]
+];
+document.getElementById('mins').innerHTML=mins.map(m=>`<div class="min${m[4]?' p':''}"><div class="ico">${m[0]}</div><h3>${m[1]}</h3><div class="role">${m[2]}</div><p>${m[3]}</p></div>`).join('');
+document.getElementById('bias').innerHTML=mins.map(m=>`<option>${m[1]}</option>`).join('');
+
+/* ---------- 國歌 ---------- */
+const songs=[["Like Ooh-Ahh",2015,1],["Cheer Up",2016],["TT",2016],["Knock Knock",2017],["Signal",2017],["Likey",2017],["Heart Shaker",2017],["What is Love?",2018],["Dance The Night Away",2018],["Yes or Yes",2018],["Fancy",2019],["Feel Special",2019],["More & More",2020],["I Can't Stop Me",2020],["Alcohol-Free",2021],["The Feels",2021],["Scientist",2021],["Talk that Talk",2022],["Set Me Free",2023],["ONE SPARK",2024],["Strategy",2024]];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+document.getElementById('songs').innerHTML=songs.map(s=>`<div class="song${s[2]?' k':''}"><b>${esc(s[0])}</b><small>${s[1]}${s[2]?'・開國國歌':''}</small></div>`).join('');
+
+/* ---------- 國史 ---------- */
+const tl=[
+["1999","總統誕辰","6 月 14 日，未來的帝國元首降生。"],
+["2015","建國元年","10 月 20 日，九人以〈Like Ooh-Ahh〉宣告建國。太上皇 Angus Cheng 奉上黃金寶座。"],
+["2015","國民命名","帝國子民獲得正式名稱：ONCE。"],
+["2016","全民手勢運動","〈TT〉風靡全境，哭臉手勢成為國家手勢。"],
+["2019","首次環球巡幸","TWICELIGHTS 世界巡演，帝國版圖跨越海洋。"],
+["2024","總統個人專輯","總統發表個人作品 abouTZU，展現元首另一面。"],
+["今日","帝國萬歲","內閣九人同心，ONCE 子民遍布全球。"]
+];
+document.getElementById('tl').innerHTML=tl.map(e=>`<div class="ev"><b>${e[0]}</b><h3>${e[1]}</h3><p>${e[2]}</p></div>`).join('');
+
+/* ---------- 憲法 ---------- */
+const arts=[
+"大周帝國為九人同心之帝國，主權屬於全體 ONCE。",
+"太上皇 Angus Cheng 為帝國最高位階，總統以下皆應敬之。",
+"總統為國家元首，對外代表帝國，對內負責美麗。",
+"國色為杏桃色與霓虹洋紅，國器為應援棒。",
+"國民有追星之自由，亦有好好睡覺之義務。",
+"任何人不得於演唱會中阻擋他人視線。",
+"每位閣員皆為帝國至寶，國民應平等愛護之。",
+"本憲法之最終解釋權，歸於太上皇與演唱會現場的大合唱。"
+];
+const nums=["第一條","第二條","第三條","第四條","第五條","第六條","第七條","第八條"];
+document.getElementById('arts').innerHTML=arts.map((a,i)=>`<div class="art"><b>${nums[i]}</b><span>${a}</span></div>`).join('');
+
+/* ---------- 身分證 ---------- */
+const W=1012,H=638,cv=document.createElement('canvas');cv.width=W;cv.height=H;
+const ctx=cv.getContext('2d'),out=document.getElementById('out'),msg=document.getElementById('msg');
+const SERIF='"Noto Serif TC","Songti TC","PMingLiU",serif',SANS='"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif';
+let photo=null,embImg=null;
+const ei=new Image();ei.onload=()=>{embImg=ei;draw()};ei.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(EMB);
+const rr=(x,y,w,h,r)=>{ctx.beginPath();ctx.roundRect?ctx.roundRect(x,y,w,h,r):ctx.rect(x,y,w,h)};
+function idNo(s){let h=7;for(const c of s)h=(h*31+c.charCodeAt(0))%100000000;return 'ONCE-'+String(h).padStart(8,'0')}
+function today(){const d=new Date();return `${d.getFullYear()}.${String(d.getMonth()+1).padStart(2,'0')}.${String(d.getDate()).padStart(2,'0')}`}
+function draw(){
+  const name=document.getElementById('nm').value.trim()||'無名子民',bias=document.getElementById('bias').value,rank=document.getElementById('rank').value;
+  ctx.clearRect(0,0,W,H);
+  ctx.save();rr(0,0,W,H,36);ctx.clip();
+  let g=ctx.createRadialGradient(150,80,40,300,300,900);g.addColorStop(0,'#2e3a86');g.addColorStop(.55,'#141b3a');g.addColorStop(1,'#0b1026');ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
+  g=ctx.createLinearGradient(0,0,W,0);g.addColorStop(0,'#fcc89b');g.addColorStop(.5,'#ff5fa2');g.addColorStop(1,'#fcc89b');ctx.fillStyle=g;ctx.fillRect(0,0,W,16);ctx.fillRect(0,H-16,W,16);
+  if(embImg){ctx.globalAlpha=.1;ctx.drawImage(embImg,600,190,460,460);ctx.globalAlpha=1}
+  ctx.restore();
+  ctx.strokeStyle='#d8ac43';ctx.lineWidth=4;rr(14,26,W-28,H-52,26);ctx.stroke();
+  if(embImg){ctx.drawImage(embImg,40,40,96,96);ctx.fillStyle='#fff';ctx.font=`900 30px ${SERIF}`;ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText('周',88,94)}
+  ctx.textAlign='left';ctx.textBaseline='alphabetic';
+  ctx.fillStyle='#f3d27a';ctx.font=`900 44px ${SERIF}`;ctx.fillText('大周帝國 國民身分證',152,96);
+  ctx.fillStyle='#d8ac43';ctx.font='700 18px Cinzel, serif';ctx.fillText('THE GREAT CHOU EMPIRE · CITIZEN ID',154,126);
+  const px=56,py=162,pw=270,ph=344;
+  ctx.save();rr(px,py,pw,ph,18);ctx.clip();
+  if(photo){const s=Math.max(pw/photo.width,ph/photo.height),w=photo.width*s,h=photo.height*s;ctx.drawImage(photo,px+(pw-w)/2,py+(ph-h)/2.6,w,h)}
+  else{ctx.fillStyle='#ffffff14';ctx.fillRect(px,py,pw,ph);ctx.fillStyle='#ffffff40';ctx.beginPath();ctx.arc(px+pw/2,py+130,58,0,7);ctx.fill();ctx.beginPath();ctx.ellipse(px+pw/2,py+ph,110,120,0,Math.PI,0);ctx.fill();ctx.fillStyle='#f2ecdc';ctx.font=`500 20px ${SANS}`;ctx.textAlign='center';ctx.fillText('上傳大頭照',px+pw/2,py+232);ctx.textAlign='left'}
+  ctx.restore();
+  ctx.strokeStyle='#d8ac43';ctx.lineWidth=3;rr(px,py,pw,ph,18);ctx.stroke();
+  const lx=366;let y=200;
+  const row=(lab,val,font,col)=>{ctx.fillStyle='#c9b98f';ctx.font=`500 19px ${SANS}`;ctx.fillText(lab,lx,y);ctx.fillStyle=col||'#f8f1df';ctx.font=font;let v=val;while(ctx.measureText(v).width>590&&v.length>1)v=v.slice(0,-1);ctx.fillText(v,lx,y+44);y+=88};
+  row('姓名',name,`900 46px ${SERIF}`,'#ffffff');
+  row('國民身分',rank,`700 30px ${SANS}`,'#fcc89b');
+  row('效忠閣員',bias,`700 30px ${SANS}`,'#ff8fbf');
+  ctx.fillStyle='#c9b98f';ctx.font=`500 19px ${SANS}`;ctx.fillText('身分證編號',lx,y);ctx.fillText('核發日',lx+330,y);
+  ctx.fillStyle='#f8f1df';ctx.font='700 26px ui-monospace, Menlo, monospace';ctx.fillText(idNo(name+bias),lx,y+38);ctx.fillText(today(),lx+330,y+38);
+  ctx.fillStyle='#d8ac43';ctx.font=`600 18px ${SERIF}`;ctx.textAlign='right';ctx.fillText('總統 周孑瑜 核發・太上皇 Angus Cheng 御准',W-50,H-44);ctx.textAlign='left';
+  ctx.save();ctx.translate(W-118,186);ctx.rotate(-.18);ctx.strokeStyle='#ff5fa2';ctx.lineWidth=4;ctx.beginPath();ctx.arc(0,0,58,0,7);ctx.stroke();ctx.lineWidth=1.5;ctx.beginPath();ctx.arc(0,0,50,0,7);ctx.stroke();ctx.fillStyle='#ff5fa2';ctx.font=`900 26px ${SERIF}`;ctx.textAlign='center';ctx.fillText('帝國',0,-4);ctx.fillText('核准',0,26);ctx.restore();
+  out.src=cv.toDataURL('image/png');
+}
+let tmr;const later=()=>{clearTimeout(tmr);tmr=setTimeout(draw,120)};
+document.getElementById('f').addEventListener('input',later);
+document.getElementById('f').addEventListener('submit',e=>e.preventDefault());
+document.getElementById('ph').addEventListener('change',e=>{
+  const f=e.target.files[0];if(!f)return;
+  const url=URL.createObjectURL(f),im=new Image();
+  im.onload=()=>{photo=im;draw();msg.textContent='照片已放上身分證。'};
+  im.onerror=()=>{msg.textContent='這張照片的格式無法讀取，請換一張 JPG 或 PNG。'};
+  im.src=url;
+});
+const fontsReady=()=>{const t=document.getElementById('nm').value+'大周帝國國民身分證姓名效忠閣員核發日總統周孑瑜太上皇御准帝國核准上傳大頭照編號'+mins.map(m=>m[1]).join('')+[...document.getElementById('rank').options].map(o=>o.text).join('');
+  return Promise.all([document.fonts.load(`900 40px "Noto Serif TC"`,t),document.fonts.load(`600 18px "Noto Serif TC"`,t),document.fonts.load(`700 30px "Noto Sans TC"`,t),document.fonts.load(`500 19px "Noto Sans TC"`,t),document.fonts.load('700 18px Cinzel')]).catch(()=>{})};
+draw();
+if(document.fonts)fontsReady().then(draw);
+document.getElementById('nm').addEventListener('change',()=>document.fonts&&document.fonts.load(`900 40px "Noto Serif TC"`,document.getElementById('nm').value).then(draw).catch(()=>{}));
+
+const dl=document.getElementById('dl');
+let downloads=null;
+const standalone=!window.claude;
+(async()=>{if(standalone)return;try{downloads=await window.claude.use('downloads')}catch(e){}if(!downloads){dl.hidden=true;msg.textContent='長按（或右鍵）身分證圖片即可儲存。'}})();
+dl.addEventListener('click',()=>{
+  draw();
+  cv.toBlob(async b=>{
+    if(standalone){const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='大周帝國身分證.png';document.body.appendChild(a);a.click();a.remove();msg.textContent='已下載！歡迎成為大周帝國國民。';return}
+    if(!downloads){msg.textContent='長按（或右鍵）身分證圖片即可儲存。';return}
+    try{await downloads.save({filename:'大周帝國身分證.png',data:b});msg.textContent='已下載！歡迎成為大周帝國國民。'}
+    catch(err){msg.textContent=err&&err.code==='declined'?'已取消下載。':'這裡無法下載，請長按或右鍵圖片儲存。'}
+  },'image/png');
+});
+}
+</script>
+</body>
+</html>
