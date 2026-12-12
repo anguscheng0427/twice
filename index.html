@@ -107,10 +107,10 @@ nav .links a:hover,nav .links a:focus-visible{background:#ffffff1a;outline:none}
 </style>
 <section id="emperor"><div class="wrap">
 <svg class="crown" viewBox="0 0 120 80" aria-hidden="true"><defs><linearGradient id="cg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7dc8c"/><stop offset="1" stop-color="#b8862a"/></linearGradient></defs><path d="M10 70 L4 18 L34 42 L60 6 L86 42 L116 18 L110 70 Z" fill="url(#cg)" stroke="#fff3c4" stroke-width="2"/><rect x="10" y="64" width="100" height="12" rx="3" fill="url(#cg)"/><circle cx="60" cy="44" r="7" fill="#ff5fa2"/><circle cx="32" cy="54" r="5" fill="#fcc89b"/><circle cx="88" cy="54" r="5" fill="#fcc89b"/><circle cx="4" cy="16" r="4" fill="#f7dc8c"/><circle cx="60" cy="5" r="5" fill="#f7dc8c"/><circle cx="116" cy="16" r="4" fill="#f7dc8c"/></svg>
-<span class="rank">帝國最高位階・位在總統之上</span>
+<span class="rank">帝國雙元首・與周總統並列</span>
 <h2 class="lat" style="font-family:Cinzel,serif">Angus Cheng</h2>
 <div class="cn">大周帝國 太上皇</div>
-<p class="lead">帝國的開國元勳與精神支柱。總統周孑瑜登基當日，由太上皇親手奉上黃金寶座；自此帝國一切國策，皆須太上皇微笑點頭方得施行。</p>
+<p class="lead">帝國的開國元勳，與總統周孑瑜並列帝國雙元首。開國大典上兩位元首並肩登基，自此帝國一切國策，皆由兩人共同頒布。</p>
 <div class="titles" id="titles"></div>
 <div class="order">
 <div><b>第 0 號</b><small>國民身分證編號</small></div>
@@ -137,14 +137,14 @@ nav .links a:hover,nav .links a:focus-visible{background:#ffffff1a;outline:none}
 <section id="president"><div class="wrap">
 <div>
 <div class="seal">瑜</div>
-<div class="tag">大周帝國 第一任總統</div>
+<div class="tag">大周帝國 第一任總統・雙元首之一</div>
 <h2>周孑瑜 閣下<small>President of the Great Chou Empire</small></h2>
 <p style="margin-top:18px;color:var(--mute)">帝國開國元首，以一身金色禮服與沉靜目光聞名於世。總統府位於舞台正中央的黃金寶座，全年開放 ONCE 子民以應援棒朝聖。</p>
 <dl class="facts">
 <div><dt>職稱</dt><dd>總統兼三軍門面統帥</dd></div>
 <div><dt>誕辰</dt><dd>6 月 14 日（國定假日）</dd></div>
 <div><dt>就職地點</dt><dd>黃金寶座</dd></div>
-<div><dt>上級</dt><dd>太上皇 Angus Cheng</dd></div>
+<div><dt>並列元首</dt><dd>太上皇 Angus Cheng</dd></div>
 </dl>
 </div>
 <div class="decree">
@@ -178,7 +178,7 @@ nav .links a:hover,nav .links a:focus-visible{background:#ffffff1a;outline:none}
 </style>
 <section id="cabinet"><div class="wrap">
 <h2>帝國內閣</h2>
-<p class="sub">九位閣員，一個帝國。每位部長的施政口號都取自帝國國歌。職務純屬粉絲虛構。</p>
+<p class="sub">雙元首領軍，九位閣員同心。每位成員的施政口號都取自帝國國歌。職務純屬粉絲虛構。</p>
 <div class="grid" id="mins"></div>
 <figure class="stagepic"><img src="stage.jpg" alt="舞台上九人身穿軍禮服，中央者坐於黃金寶座，背景大螢幕寫著大周帝國"><figcaption>開國大典實況：總統登基，八部閣員列隊兩側，全場應援棒齊亮。</figcaption></figure>
 </div></section>
@@ -251,7 +251,7 @@ nav .links a:hover,nav .links a:focus-visible{background:#ffffff1a;outline:none}
 </style>
 <section id="law"><div class="wrap"><div class="doc">
 <h2>大周帝國憲法</h2>
-<div class="pre">建國元年 由太上皇御准・ONCE 全體子民共同制定</div>
+<div class="pre">建國元年 由兩位元首頒布・ONCE 全體子民共同制定</div>
 <div class="arts" id="arts"></div>
 </div></div></section>
 
@@ -275,7 +275,8 @@ input:focus-visible,select:focus-visible{outline:3px solid var(--mag);outline-of
 <label>大頭照<input type="file" id="ph" accept="image/*"></label>
 <label>姓名<input id="nm" maxlength="14" value="王小明"></label>
 <label>最愛的閣員<select id="bias"></select></label>
-<label>國民身分<select id="rank"><option>一般國民</option><option>應援棒守衛隊</option><option>總統府禮賓官</option><option>國歌合唱團團員</option><option>帝國首席粉絲</option></select></label>
+<label>國民身分<select id="rank"><option>一般國民</option><option>應援棒守衛隊</option><option>總統府禮賓官</option><option>國歌合唱團團員</option><option>帝國首席粉絲</option><option value="__o">其他（自行填寫）</option></select></label>
+<label id="rkl" hidden>自訂身分<input id="rk2" maxlength="14" placeholder="例如：帝國御用攝影師"></label>
 </form>
 </div>
 <div>
@@ -291,7 +292,7 @@ footer b{color:var(--gold2);font-family:"Noto Serif TC",serif}
 </style>
 <div class="stripe"></div>
 <footer><div class="wrap">
-<div><b>♛ 大周帝國</b>　The Great Chou Empire・太上皇 Angus Cheng 御准</div>
+<div><b>♛ 大周帝國</b>　The Great Chou Empire・總統周孑瑜與太上皇 Angus Cheng 共同治理</div>
 <div>本站為粉絲惡搞創作，與任何真實國家、經紀公司或官方單位無關。</div>
 </div></footer>
 
@@ -311,15 +312,16 @@ document.getElementById('titles').innerHTML=titles.map(t=>`<span>${t}</span>`).j
 
 /* ---------- 內閣 ---------- */
 const mins=[
-["瑜","周孑瑜","總統","帝國元首，坐鎮黃金寶座。施政口號：Feel Special。",1],
-["娜","林娜璉","國務總理","統籌內閣與兔兔外交。施政口號：POP!"],
-["延","俞定延","國防部長","帥氣守護疆土。施政口號：Signal。"],
-["桃","平井桃","文化部長（舞蹈司）","國家舞蹈標準制定者。施政口號：Dance The Night Away。"],
-["湊","湊崎紗夏","外交部長","以笑容締結邦交。施政口號：Cheer Up（Shy shy shy）。"],
-["效","朴志效","國會議長","主音兼隊長，一聲令下全場齊唱。施政口號：Killin' Me Good。"],
-["名","名井南","藝術部長","優雅芭蕾之魂。施政口號：What is Love?"],
-["賢","金多賢","新聞部長","國家綜藝台台長。施政口號：Knock Knock。"],
-["彩","孫彩瑛","創意部長","國家畫院院長兼作詞官。施政口號：Fancy。"]
+["瑜","周孑瑜","總統","帝國雙元首之一，坐鎮黃金寶座。施政口號：Feel Special。",1],
+["A","Angus Cheng","太上皇","帝國雙元首之一，與總統並列。施政口號：One in a million!",1],
+["蓮","林娜蓮","國務總理","統籌內閣與兔兔外交。施政口號：POP!"],
+["廷","俞定廷","國防部長","帥氣守護疆土。施政口號：Signal。"],
+["丼","平丼桃","文化部長（舞蹈司）","國家舞蹈標準制定者。施政口號：Dance The Night Away。"],
+["鯊","湊崎鯊夏","外交部長","以笑容締結邦交。施政口號：Cheer Up（Shy shy shy）。"],
+["笑","朴志笑","國會議長","主音兼隊長，一聲令下全場齊唱。施政口號：Killin' Me Good。"],
+["南","名丼南","藝術部長","優雅芭蕾之魂。施政口號：What is Love?"],
+["兜","金兜賢","新聞部長","國家綜藝台台長。施政口號：Knock Knock。"],
+["踩","孫踩瑛","創意部長","國家畫院院長兼作詞官。施政口號：Fancy。"]
 ];
 document.getElementById('mins').innerHTML=mins.map(m=>`<div class="min${m[4]?' p':''}"><div class="ico">${m[0]}</div><h3>${m[1]}</h3><div class="role">${m[2]}</div><p>${m[3]}</p></div>`).join('');
 document.getElementById('bias').innerHTML=mins.map(m=>`<option>${m[1]}</option>`).join('');
@@ -332,7 +334,7 @@ document.getElementById('songs').innerHTML=songs.map(s=>`<div class="song${s[2]?
 /* ---------- 國史 ---------- */
 const tl=[
 ["1999","總統誕辰","6 月 14 日，未來的帝國元首降生。"],
-["2015","建國元年","10 月 20 日，九人以〈Like Ooh-Ahh〉宣告建國。太上皇 Angus Cheng 奉上黃金寶座。"],
+["2015","建國元年","10 月 20 日，九人以〈Like Ooh-Ahh〉宣告建國。總統周孑瑜與太上皇 Angus Cheng 並肩登基，成為帝國雙元首。"],
 ["2015","國民命名","帝國子民獲得正式名稱：ONCE。"],
 ["2016","全民手勢運動","〈TT〉風靡全境，哭臉手勢成為國家手勢。"],
 ["2019","首次環球巡幸","TWICELIGHTS 世界巡演，帝國版圖跨越海洋。"],
@@ -344,13 +346,13 @@ document.getElementById('tl').innerHTML=tl.map(e=>`<div class="ev"><b>${e[0]}</b
 /* ---------- 憲法 ---------- */
 const arts=[
 "大周帝國為九人同心之帝國，主權屬於全體 ONCE。",
-"太上皇 Angus Cheng 為帝國最高位階，總統以下皆應敬之。",
-"總統為國家元首，對外代表帝國，對內負責美麗。",
+"總統周孑瑜與太上皇 Angus Cheng 並列帝國元首，地位平等，共同治國。",
+"兩位元首對外代表帝國，對內負責美麗與快樂。",
 "國色為杏桃色與霓虹洋紅，國器為應援棒。",
 "國民有追星之自由，亦有好好睡覺之義務。",
 "任何人不得於演唱會中阻擋他人視線。",
 "每位閣員皆為帝國至寶，國民應平等愛護之。",
-"本憲法之最終解釋權，歸於太上皇與演唱會現場的大合唱。"
+"本憲法之最終解釋權，歸於兩位元首與演唱會現場的大合唱。"
 ];
 const nums=["第一條","第二條","第三條","第四條","第五條","第六條","第七條","第八條"];
 document.getElementById('arts').innerHTML=arts.map((a,i)=>`<div class="art"><b>${nums[i]}</b><span>${a}</span></div>`).join('');
@@ -365,7 +367,7 @@ const rr=(x,y,w,h,r)=>{ctx.beginPath();ctx.roundRect?ctx.roundRect(x,y,w,h,r):ct
 function idNo(s){let h=7;for(const c of s)h=(h*31+c.charCodeAt(0))%100000000;return 'ONCE-'+String(h).padStart(8,'0')}
 function today(){const d=new Date();return `${d.getFullYear()}.${String(d.getMonth()+1).padStart(2,'0')}.${String(d.getDate()).padStart(2,'0')}`}
 function draw(){
-  const name=document.getElementById('nm').value.trim()||'無名子民',bias=document.getElementById('bias').value,rank=document.getElementById('rank').value;
+  const name=document.getElementById('nm').value.trim()||'無名子民',bias=document.getElementById('bias').value,rv=document.getElementById('rank').value,rank=rv==='__o'?(document.getElementById('rk2').value.trim()||'自訂身分'):rv;
   ctx.clearRect(0,0,W,H);
   ctx.save();rr(0,0,W,H,36);ctx.clip();
   let g=ctx.createRadialGradient(150,80,40,300,300,900);g.addColorStop(0,'#2e3a86');g.addColorStop(.55,'#141b3a');g.addColorStop(1,'#0b1026');ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
@@ -390,12 +392,14 @@ function draw(){
   row('效忠閣員',bias,`700 30px ${SANS}`,'#ff8fbf');
   ctx.fillStyle='#c9b98f';ctx.font=`500 19px ${SANS}`;ctx.fillText('身分證編號',lx,y);ctx.fillText('核發日',lx+330,y);
   ctx.fillStyle='#f8f1df';ctx.font='700 26px ui-monospace, Menlo, monospace';ctx.fillText(idNo(name+bias),lx,y+38);ctx.fillText(today(),lx+330,y+38);
-  ctx.fillStyle='#d8ac43';ctx.font=`600 18px ${SERIF}`;ctx.textAlign='right';ctx.fillText('總統 周孑瑜 核發・太上皇 Angus Cheng 御准',W-50,H-44);ctx.textAlign='left';
+  ctx.fillStyle='#d8ac43';ctx.font=`600 18px ${SERIF}`;ctx.textAlign='right';ctx.fillText('總統 周孑瑜・太上皇 Angus Cheng 共同核發',W-50,H-44);ctx.textAlign='left';
   ctx.save();ctx.translate(W-118,186);ctx.rotate(-.18);ctx.strokeStyle='#ff5fa2';ctx.lineWidth=4;ctx.beginPath();ctx.arc(0,0,58,0,7);ctx.stroke();ctx.lineWidth=1.5;ctx.beginPath();ctx.arc(0,0,50,0,7);ctx.stroke();ctx.fillStyle='#ff5fa2';ctx.font=`900 26px ${SERIF}`;ctx.textAlign='center';ctx.fillText('帝國',0,-4);ctx.fillText('核准',0,26);ctx.restore();
   out.src=cv.toDataURL('image/png');
 }
 let tmr;const later=()=>{clearTimeout(tmr);tmr=setTimeout(draw,120)};
 document.getElementById('f').addEventListener('input',later);
+document.getElementById('rank').addEventListener('change',e=>{const o=e.target.value==='__o';document.getElementById('rkl').hidden=!o;if(o)document.getElementById('rk2').focus();draw()});
+document.getElementById('rk2').addEventListener('change',()=>document.fonts&&document.fonts.load(`700 30px "Noto Sans TC"`,document.getElementById('rk2').value).then(draw).catch(()=>{}));
 document.getElementById('f').addEventListener('submit',e=>e.preventDefault());
 document.getElementById('ph').addEventListener('change',e=>{
   const f=e.target.files[0];if(!f)return;
@@ -404,7 +408,7 @@ document.getElementById('ph').addEventListener('change',e=>{
   im.onerror=()=>{msg.textContent='這張照片的格式無法讀取，請換一張 JPG 或 PNG。'};
   im.src=url;
 });
-const fontsReady=()=>{const t=document.getElementById('nm').value+'大周帝國國民身分證姓名效忠閣員核發日總統周孑瑜太上皇御准帝國核准上傳大頭照編號'+mins.map(m=>m[1]).join('')+[...document.getElementById('rank').options].map(o=>o.text).join('');
+const fontsReady=()=>{const t=document.getElementById('nm').value+'大周帝國國民身分證姓名效忠閣員核發日總統周孑瑜太上皇共同核發帝國其他核准上傳大頭照編號'+mins.map(m=>m[1]).join('')+[...document.getElementById('rank').options].map(o=>o.text).join('');
   return Promise.all([document.fonts.load(`900 40px "Noto Serif TC"`,t),document.fonts.load(`600 18px "Noto Serif TC"`,t),document.fonts.load(`700 30px "Noto Sans TC"`,t),document.fonts.load(`500 19px "Noto Sans TC"`,t),document.fonts.load('700 18px Cinzel')]).catch(()=>{})};
 draw();
 if(document.fonts)fontsReady().then(draw);
